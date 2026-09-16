@@ -2,7 +2,10 @@ Sistema para la gestión de un parqueadero de bicicletas, desarrollado aplicando
 
 Componentes tecnicos:
 
--Lenguaje Java -JDK 21 -Maven 3.2 -Desarrollado por: Daniel Alejandro Romero Murcia
+-Lenguaje Java 
+-JDK 21 
+-Maven 3.2 
+-Desarrollado por: Daniel Alejandro Romero Murcia
 
 Asesorado por: Vinni
 
